@@ -21,7 +21,7 @@
 - [ ] Prepare for deployment (Vercel config, etc.)
 - [ ] Test all features locally
 - [x] Initialize Git repository
-- [ ] Add and commit files
-- [ ] Install GitHub CLI if needed
-- [ ] Create GitHub repository
-- [ ] Push code to GitHub
+- [x] Add and commit files
+- [x] Install GitHub CLI if needed
+- [x] Create GitHub repository
+- [x] Push code to GitHub
